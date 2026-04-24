@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "931220480173",
+    "project_id": "footballleague-16e72",
+    "storage_bucket": "footballleague-16e72.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:931220480173:android:758f2110bf86c70927e624",
+        "android_client_info": {
+          "package_name": "com.example.mega_super_league2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApHquVi7F7carupvnjDg5MhbQTK4qvbVU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

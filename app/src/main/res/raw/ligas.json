@@ -1,0 +1,9 @@
+{
+  "ligas": [
+    {"id": "4335", "nombre": "La Liga",       "pais": "España"},
+    {"id": "4328", "nombre": "Premier League", "pais": "Inglaterra"},
+    {"id": "4332", "nombre": "Serie A",        "pais": "Italia"},
+    {"id": "4331", "nombre": "Bundesliga",     "pais": "Alemania"},
+    {"id": "4334", "nombre": "Ligue 1",        "pais": "Francia"}
+  ]
+}

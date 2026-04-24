@@ -1,0 +1,68 @@
+@startuml
+class com.example.mega_super_league2.RegisterFragment$Companion {
++ void newInstance(String,String)
+}
+
+class com.example.mega_super_league2.RegisterFragment {
+- String? param1
+- String? param2
++ void onCreate(Bundle?)
++ View? onCreateView(LayoutInflater,ViewGroup?,Bundle?)
+}
+
+
+class com.example.mega_super_league2.LigaFragment$Companion {
++ void newInstance(String,String)
+}
+
+class com.example.mega_super_league2.LigaFragment {
+- String? param1
+- String? param2
++ void onCreate(Bundle?)
++ View? onCreateView(LayoutInflater,ViewGroup?,Bundle?)
+}
+
+
+class com.example.mega_super_league2.MainFragment$Companion {
++ void newInstance(String,String)
+}
+
+class com.example.mega_super_league2.MainFragment {
+- String? param1
+- String? param2
++ void onCreate(Bundle?)
++ View? onCreateView(LayoutInflater,ViewGroup?,Bundle?)
+}
+
+
+class com.example.mega_super_league2.MainActivity {
+- NavController navController
++  navHostFragment
++ void onCreate(Bundle?)
+}
+
+
+class com.example.mega_super_league2.LoginFragment$Companion {
++ void newInstance(String,String)
+}
+
+class com.example.mega_super_league2.LoginFragment {
+- String? param1
+- String? param2
++ void onCreate(Bundle?)
++ View? onCreateView(LayoutInflater,ViewGroup?,Bundle?)
+}
+
+
+
+
+com.example.mega_super_league2.RegisterFragment +.. com.example.mega_super_league2.RegisterFragment$Companion
+androidx.fragment.app.Fragment <|-- com.example.mega_super_league2.RegisterFragment
+com.example.mega_super_league2.LigaFragment +.. com.example.mega_super_league2.LigaFragment$Companion
+androidx.fragment.app.Fragment <|-- com.example.mega_super_league2.LigaFragment
+com.example.mega_super_league2.MainFragment +.. com.example.mega_super_league2.MainFragment$Companion
+androidx.fragment.app.Fragment <|-- com.example.mega_super_league2.MainFragment
+androidx.appcompat.app.AppCompatActivity <|-- com.example.mega_super_league2.MainActivity
+com.example.mega_super_league2.LoginFragment +.. com.example.mega_super_league2.LoginFragment$Companion
+androidx.fragment.app.Fragment <|-- com.example.mega_super_league2.LoginFragment
+@enduml
